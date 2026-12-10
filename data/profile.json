@@ -159,32 +159,32 @@
     "url": "https://github.com/emrebayrakk/grabbit",
     "stargazerCount": 0,
     "forkCount": 0,
-    "pushedAt": "2026-11-17T19:17:38Z",
+    "pushedAt": "2026-12-10T17:50:27Z",
     "languages": {
      "edges": [
       {
-       "size": 303639,
-       "node": {
-        "name": "JavaScript",
-        "color": "#f1e05a"
-       }
-      },
-      {
-       "size": 296951,
+       "size": 326489,
        "node": {
         "name": "Rust",
         "color": "#dea584"
        }
       },
       {
-       "size": 36667,
+       "size": 322671,
+       "node": {
+        "name": "JavaScript",
+        "color": "#f1e05a"
+       }
+      },
+      {
+       "size": 37973,
        "node": {
         "name": "CSS",
         "color": "#663399"
        }
       },
       {
-       "size": 30301,
+       "size": 31867,
        "node": {
         "name": "HTML",
         "color": "#e34c26"
@@ -212,21 +212,21 @@
  "recent": {
   "nodes": [
    {
-    "name": "emrebayrakk",
-    "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-09T11:23:03Z",
+    "name": "grabbit",
+    "url": "https://github.com/emrebayrakk/grabbit",
+    "pushedAt": "2026-12-10T17:50:27Z",
     "primaryLanguage": {
-     "name": "JavaScript",
-     "color": "#f1e05a"
+     "name": "Rust",
+     "color": "#dea584"
     },
     "defaultBranchRef": {
      "target": {
       "history": {
        "nodes": [
         {
-         "abbreviatedOid": "489f232",
-         "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-09T11:23:02Z"
+         "abbreviatedOid": "e51a696",
+         "messageHeadline": "Grabbit 3.0.4: copy a plain extension folder path",
+         "committedDate": "2026-12-10T17:50:19Z"
         }
        ]
       }
@@ -234,9 +234,9 @@
     }
    },
    {
-    "name": "grabbit",
-    "url": "https://github.com/emrebayrakk/grabbit",
-    "pushedAt": "2026-11-17T19:17:38Z",
+    "name": "emrebayrakk",
+    "url": "https://github.com/emrebayrakk/emrebayrakk",
+    "pushedAt": "2026-12-10T13:36:12Z",
     "primaryLanguage": {
      "name": "JavaScript",
      "color": "#f1e05a"
@@ -246,9 +246,9 @@
       "history": {
        "nodes": [
         {
-         "abbreviatedOid": "f2edcaa",
-         "messageHeadline": "Grabbit 3.0: rewrite in Rust with Tauri",
-         "committedDate": "2026-11-17T19:17:02Z"
+         "abbreviatedOid": "2c26854",
+         "messageHeadline": "chore: refresh profile data [skip ci]",
+         "committedDate": "2026-12-10T03:01:59Z"
         }
        ]
       }
@@ -1388,28 +1388,28 @@
     "languages": {
      "edges": [
       {
-       "size": 303639,
+       "size": 322671,
        "node": {
         "name": "JavaScript",
         "color": "#f1e05a"
        }
       },
       {
-       "size": 30301,
+       "size": 31867,
        "node": {
         "name": "HTML",
         "color": "#e34c26"
        }
       },
       {
-       "size": 36667,
+       "size": 37973,
        "node": {
         "name": "CSS",
         "color": "#663399"
        }
       },
       {
-       "size": 296951,
+       "size": 326489,
        "node": {
         "name": "Rust",
         "color": "#dea584"
@@ -1442,10 +1442,10 @@
   ]
  },
  "contributionsCollection": {
-  "totalCommitContributions": 30,
+  "totalCommitContributions": 33,
   "totalPullRequestContributions": 0,
   "contributionCalendar": {
-   "totalContributions": 36
+   "totalContributions": 39
   }
  }
 }

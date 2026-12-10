@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-now-dark.svg"><img src="assets/tr/region-now-light.svg" alt="Şu an" width="100%"></picture>
 
-<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: grabbit (Grabbit 3.0: rewrite in Rust with Tauri); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README); reqlab (docs: link privacy policy page)" width="100%"></picture></a>
+<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README); reqlab (docs: link privacy policy page)" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-pinned-dark.svg"><img src="assets/tr/region-pinned-light.svg" alt="Sabitlenen projeler" width="100%"></picture>
 
@@ -32,7 +32,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-langs-dark.svg"><img src="assets/tr/region-langs-light.svg" alt="Diller" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/languages-dark.svg"><img src="assets/tr/languages-light.svg" alt="Dil dağılımı: JavaScript %71.8, CSS %15.6, C# %4.6, HTML %4.3, SCSS %1.8, Rust %1.3" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/languages-dark.svg"><img src="assets/tr/languages-light.svg" alt="Dil dağılımı: JavaScript %71.7, CSS %15.5, C# %4.6, HTML %4.3, SCSS %1.8, Rust %1.4" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-tools-dark.svg"><img src="assets/tr/region-tools-light.svg" alt="Araç zinciri" width="100%"></picture>
 
@@ -40,7 +40,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-stats-dark.svg"><img src="assets/tr/region-stats-light.svg" alt="İstatistik" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 36 katkı, 30 commit, 36 public repo, 5 yıldız." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 39 katkı, 33 commit, 36 public repo, 5 yıldız." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake.svg" alt="Katkı grafiği yılanı" width="100%"></picture>
 

@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-now-dark.svg"><img src="assets/en/region-now-light.svg" alt="Now" width="100%"></picture>
 
-<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/now-dark.svg"><img src="assets/en/now-light.svg" alt="Latest commits: grabbit (Grabbit 3.0: rewrite in Rust with Tauri); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README); reqlab (docs: link privacy policy page)" width="100%"></picture></a>
+<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/now-dark.svg"><img src="assets/en/now-light.svg" alt="Latest commits: grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README); reqlab (docs: link privacy policy page)" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-pinned-dark.svg"><img src="assets/en/region-pinned-light.svg" alt="Pinned projects" width="100%"></picture>
 
@@ -32,7 +32,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-langs-dark.svg"><img src="assets/en/region-langs-light.svg" alt="Languages" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/languages-dark.svg"><img src="assets/en/languages-light.svg" alt="Languages: JavaScript 71.8%, CSS 15.6%, C# 4.6%, HTML 4.3%, SCSS 1.8%, Rust 1.3%" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/languages-dark.svg"><img src="assets/en/languages-light.svg" alt="Languages: JavaScript 71.7%, CSS 15.5%, C# 4.6%, HTML 4.3%, SCSS 1.8%, Rust 1.4%" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-tools-dark.svg"><img src="assets/en/region-tools-light.svg" alt="Toolchain" width="100%"></picture>
 
@@ -40,7 +40,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/region-stats-dark.svg"><img src="assets/en/region-stats-light.svg" alt="Stats" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stats-dark.svg"><img src="assets/en/stats-light.svg" alt="36 contributions in the last 12 months, 30 commits, 36 public repositories, 5 stars." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/en/stats-dark.svg"><img src="assets/en/stats-light.svg" alt="39 contributions in the last 12 months, 33 commits, 36 public repositories, 5 stars." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake.svg" alt="Contribution snake" width="100%"></picture>
 
