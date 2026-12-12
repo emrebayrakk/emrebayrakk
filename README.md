@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-now-dark.svg"><img src="assets/tr/region-now-light.svg" alt="Şu an" width="100%"></picture>
 
-<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README); reqlab (docs: link privacy policy page)" width="100%"></picture></a>
+<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: mess-erp-android (MESS ERP Android sürüm deposu); grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); x-instagram-automation (feat: editable plan steps and glass redesign (v2.7.0)); taskhub-mobile (README)" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-pinned-dark.svg"><img src="assets/tr/region-pinned-light.svg" alt="Sabitlenen projeler" width="100%"></picture>
 
@@ -40,8 +40,8 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-stats-dark.svg"><img src="assets/tr/region-stats-light.svg" alt="İstatistik" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 39 katkı, 33 commit, 36 public repo, 5 yıldız." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 41 katkı, 34 commit, 37 public repo, 5 yıldız." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake.svg" alt="Katkı grafiği yılanı" width="100%"></picture>
 
-<p align="center"><sub>// generate.mjs + GitHub Actions ile otomatik güncellenir · üretildi 2026-12-11</sub></p>
+<p align="center"><sub>// generate.mjs + GitHub Actions ile otomatik güncellenir · üretildi 2026-12-12</sub></p>
