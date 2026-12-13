@@ -126,11 +126,11 @@
     "url": "https://github.com/emrebayrakk/x-instagram-automation",
     "stargazerCount": 1,
     "forkCount": 1,
-    "pushedAt": "2026-10-29T11:24:57Z",
+    "pushedAt": "2026-12-13T15:48:03Z",
     "languages": {
      "edges": [
       {
-       "size": 497760,
+       "size": 564868,
        "node": {
         "name": "JavaScript",
         "color": "#f1e05a"
@@ -144,7 +144,7 @@
        }
       },
       {
-       "size": 9341,
+       "size": 9384,
        "node": {
         "name": "HTML",
         "color": "#e34c26"
@@ -212,28 +212,9 @@
  "recent": {
   "nodes": [
    {
-    "name": "mess-erp-android",
-    "url": "https://github.com/emrebayrakk/mess-erp-android",
-    "pushedAt": "2026-12-12T20:57:25Z",
-    "primaryLanguage": null,
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "af68c38",
-         "messageHeadline": "MESS ERP Android sürüm deposu",
-         "committedDate": "2026-12-11T20:37:28Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
-    "name": "emrebayrakk",
-    "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-12T14:01:28Z",
+    "name": "x-instagram-automation",
+    "url": "https://github.com/emrebayrakk/x-instagram-automation",
+    "pushedAt": "2026-12-13T15:48:03Z",
     "primaryLanguage": {
      "name": "JavaScript",
      "color": "#f1e05a"
@@ -243,9 +224,50 @@
       "history": {
        "nodes": [
         {
-         "abbreviatedOid": "fc1581c",
+         "abbreviatedOid": "2ad1726",
+         "messageHeadline": "Merge pull request #6 from emrebayrakk/feat/plan-fill-shortfall",
+         "committedDate": "2026-12-13T15:48:03Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "name": "emrebayrakk",
+    "url": "https://github.com/emrebayrakk/emrebayrakk",
+    "pushedAt": "2026-12-13T12:16:04Z",
+    "primaryLanguage": {
+     "name": "JavaScript",
+     "color": "#f1e05a"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "1a71597",
          "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-12T09:35:17Z"
+         "committedDate": "2026-12-13T04:27:08Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "name": "mess-erp-android",
+    "url": "https://github.com/emrebayrakk/mess-erp-android",
+    "pushedAt": "2026-12-13T09:26:24Z",
+    "primaryLanguage": null,
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "af68c38",
+         "messageHeadline": "MESS ERP Android sürüm deposu",
+         "committedDate": "2026-12-11T20:37:28Z"
         }
        ]
       }
@@ -309,28 +331,6 @@
          "abbreviatedOid": "2ed3327",
          "messageHeadline": "README",
          "committedDate": "2026-10-26T07:55:50Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
-    "name": "x-instagram-automation",
-    "url": "https://github.com/emrebayrakk/x-instagram-automation",
-    "pushedAt": "2026-10-29T11:24:57Z",
-    "primaryLanguage": {
-     "name": "JavaScript",
-     "color": "#f1e05a"
-    },
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "af264e7",
-         "messageHeadline": "feat: editable plan steps and glass redesign (v2.7.0)",
-         "committedDate": "2026-10-29T11:24:54Z"
         }
        ]
       }
@@ -1327,14 +1327,14 @@
     "languages": {
      "edges": [
       {
-       "size": 497760,
+       "size": 564868,
        "node": {
         "name": "JavaScript",
         "color": "#f1e05a"
        }
       },
       {
-       "size": 9341,
+       "size": 9384,
        "node": {
         "name": "HTML",
         "color": "#e34c26"
@@ -1446,10 +1446,10 @@
   ]
  },
  "contributionsCollection": {
-  "totalCommitContributions": 34,
-  "totalPullRequestContributions": 0,
+  "totalCommitContributions": 40,
+  "totalPullRequestContributions": 6,
   "contributionCalendar": {
-   "totalContributions": 41
+   "totalContributions": 53
   }
  }
 }
