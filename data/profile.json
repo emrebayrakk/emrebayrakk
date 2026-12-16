@@ -212,9 +212,28 @@
  "recent": {
   "nodes": [
    {
+    "name": "mess-erp-android",
+    "url": "https://github.com/emrebayrakk/mess-erp-android",
+    "pushedAt": "2026-12-16T20:47:39Z",
+    "primaryLanguage": null,
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "af68c38",
+         "messageHeadline": "MESS ERP Android sürüm deposu",
+         "committedDate": "2026-12-11T20:37:28Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
     "name": "emrebayrakk",
     "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-15T18:52:10Z",
+    "pushedAt": "2026-12-16T11:19:31Z",
     "primaryLanguage": {
      "name": "JavaScript",
      "color": "#f1e05a"
@@ -224,9 +243,9 @@
       "history": {
        "nodes": [
         {
-         "abbreviatedOid": "d16cc69",
+         "abbreviatedOid": "493bb5e",
          "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-15T13:56:40Z"
+         "committedDate": "2026-12-16T08:34:44Z"
         }
        ]
       }
@@ -249,25 +268,6 @@
          "abbreviatedOid": "2ad1726",
          "messageHeadline": "Merge pull request #6 from emrebayrakk/feat/plan-fill-shortfall",
          "committedDate": "2026-12-13T15:48:03Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
-    "name": "mess-erp-android",
-    "url": "https://github.com/emrebayrakk/mess-erp-android",
-    "pushedAt": "2026-12-13T09:26:24Z",
-    "primaryLanguage": null,
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "af68c38",
-         "messageHeadline": "MESS ERP Android sürüm deposu",
-         "committedDate": "2026-12-11T20:37:28Z"
         }
        ]
       }
