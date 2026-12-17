@@ -11,7 +11,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-now-dark.svg"><img src="assets/tr/region-now-light.svg" alt="Şu an" width="100%"></picture>
 
-<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: x-instagram-automation (Merge pull request #6 from emrebayrakk/feat/plan-fill-shortfall); mess-erp-android (MESS ERP Android sürüm deposu); grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu); taskhub-mobile (README)" width="100%"></picture></a>
+<a href="https://github.com/emrebayrakk?tab=repositories&sort=updated"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/now-dark.svg"><img src="assets/tr/now-light.svg" alt="Son commit'ler: diffmind (Post a &quot;reviewed, no issues found&quot; comment on clean automatic reviews); x-instagram-automation (Merge pull request #6 from emrebayrakk/feat/plan-fill-shortfall); mess-erp-android (MESS ERP Android sürüm deposu); grabbit (Grabbit 3.0.4: copy a plain extension folder path); VehiclesControl (Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu)" width="100%"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-pinned-dark.svg"><img src="assets/tr/region-pinned-light.svg" alt="Sabitlenen projeler" width="100%"></picture>
 
@@ -32,7 +32,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-langs-dark.svg"><img src="assets/tr/region-langs-light.svg" alt="Diller" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/languages-dark.svg"><img src="assets/tr/languages-light.svg" alt="Dil dağılımı: JavaScript %71.8, CSS %15.5, C# %4.6, HTML %4.3, SCSS %1.8, Rust %1.4" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/languages-dark.svg"><img src="assets/tr/languages-light.svg" alt="Dil dağılımı: JavaScript %70.5, CSS %14.9, C# %4.4, HTML %4.1, Rust %3.8, SCSS %1.7" width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-tools-dark.svg"><img src="assets/tr/region-tools-light.svg" alt="Araç zinciri" width="100%"></picture>
 
@@ -40,7 +40,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/region-stats-dark.svg"><img src="assets/tr/region-stats-light.svg" alt="İstatistik" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 53 katkı, 40 commit, 37 public repo, 5 yıldız." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tr/stats-dark.svg"><img src="assets/tr/stats-light.svg" alt="Son 12 ayda 71 katkı, 55 commit, 38 public repo, 5 yıldız." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/emrebayrakk/emrebayrakk/output/github-snake.svg" alt="Katkı grafiği yılanı" width="100%"></picture>
 
