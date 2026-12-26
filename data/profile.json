@@ -157,7 +157,7 @@
     "name": "grabbit",
     "description": "Fast, free IDM alternative for Windows written in Rust: multi-connection downloads, resume, browser integration, YouTube & social media videos (MP3 too), HLS streams and full-size images. 4 MB installer.",
     "url": "https://github.com/emrebayrakk/grabbit",
-    "stargazerCount": 0,
+    "stargazerCount": 1,
     "forkCount": 0,
     "pushedAt": "2026-12-10T17:50:27Z",
     "languages": {
@@ -214,7 +214,7 @@
    {
     "name": "mess-erp-android",
     "url": "https://github.com/emrebayrakk/mess-erp-android",
-    "pushedAt": "2026-12-26T10:05:24Z",
+    "pushedAt": "2026-12-26T19:20:29Z",
     "primaryLanguage": null,
     "defaultBranchRef": {
      "target": {
@@ -233,7 +233,7 @@
    {
     "name": "emrebayrakk",
     "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-26T05:54:07Z",
+    "pushedAt": "2026-12-26T13:03:58Z",
     "primaryLanguage": {
      "name": "JavaScript",
      "color": "#f1e05a"
@@ -243,9 +243,9 @@
       "history": {
        "nodes": [
         {
-         "abbreviatedOid": "ddf9a0f",
+         "abbreviatedOid": "51cc469",
          "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-26T05:54:05Z"
+         "committedDate": "2026-12-26T13:03:57Z"
         }
        ]
       }
@@ -1381,7 +1381,7 @@
    },
    {
     "name": "grabbit",
-    "stargazerCount": 0,
+    "stargazerCount": 1,
     "languages": {
      "edges": [
       {
