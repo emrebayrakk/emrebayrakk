@@ -212,31 +212,9 @@
  "recent": {
   "nodes": [
    {
-    "name": "emrebayrakk",
-    "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-27T05:46:03Z",
-    "primaryLanguage": {
-     "name": "JavaScript",
-     "color": "#f1e05a"
-    },
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "4932657",
-         "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-27T05:46:02Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
     "name": "mess-erp-android",
     "url": "https://github.com/emrebayrakk/mess-erp-android",
-    "pushedAt": "2026-12-26T19:20:29Z",
+    "pushedAt": "2026-12-27T19:57:26Z",
     "primaryLanguage": null,
     "defaultBranchRef": {
      "target": {
@@ -246,6 +224,47 @@
          "abbreviatedOid": "af68c38",
          "messageHeadline": "MESS ERP Android sürüm deposu",
          "committedDate": "2026-12-11T20:37:28Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "name": "taskhub-mobile",
+    "url": "https://github.com/emrebayrakk/taskhub-mobile",
+    "pushedAt": "2026-12-27T17:47:06Z",
+    "primaryLanguage": null,
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "2ed3327",
+         "messageHeadline": "README",
+         "committedDate": "2026-10-26T07:55:50Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
+    "name": "emrebayrakk",
+    "url": "https://github.com/emrebayrakk/emrebayrakk",
+    "pushedAt": "2026-12-27T13:17:36Z",
+    "primaryLanguage": {
+     "name": "JavaScript",
+     "color": "#f1e05a"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "3c615e3",
+         "messageHeadline": "chore: refresh profile data [skip ci]",
+         "committedDate": "2026-12-27T13:17:35Z"
         }
        ]
       }
@@ -334,25 +353,6 @@
          "abbreviatedOid": "d588c96",
          "messageHeadline": "Çok kiracılı galeri yönetim sistemine dönüşüm ve .NET 10 modernizasyonu",
          "committedDate": "2026-11-08T20:55:35Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
-    "name": "taskhub-mobile",
-    "url": "https://github.com/emrebayrakk/taskhub-mobile",
-    "pushedAt": "2026-11-03T09:05:28Z",
-    "primaryLanguage": null,
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "2ed3327",
-         "messageHeadline": "README",
-         "committedDate": "2026-10-26T07:55:50Z"
         }
        ]
       }
