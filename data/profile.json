@@ -212,6 +212,28 @@
  "recent": {
   "nodes": [
    {
+    "name": "emrebayrakk",
+    "url": "https://github.com/emrebayrakk/emrebayrakk",
+    "pushedAt": "2026-12-27T04:50:52Z",
+    "primaryLanguage": {
+     "name": "JavaScript",
+     "color": "#f1e05a"
+    },
+    "defaultBranchRef": {
+     "target": {
+      "history": {
+       "nodes": [
+        {
+         "abbreviatedOid": "eb60698",
+         "messageHeadline": "chore: refresh profile data [skip ci]",
+         "committedDate": "2026-12-26T21:50:28Z"
+        }
+       ]
+      }
+     }
+    }
+   },
+   {
     "name": "mess-erp-android",
     "url": "https://github.com/emrebayrakk/mess-erp-android",
     "pushedAt": "2026-12-26T19:20:29Z",
@@ -224,28 +246,6 @@
          "abbreviatedOid": "af68c38",
          "messageHeadline": "MESS ERP Android sürüm deposu",
          "committedDate": "2026-12-11T20:37:28Z"
-        }
-       ]
-      }
-     }
-    }
-   },
-   {
-    "name": "emrebayrakk",
-    "url": "https://github.com/emrebayrakk/emrebayrakk",
-    "pushedAt": "2026-12-26T13:03:58Z",
-    "primaryLanguage": {
-     "name": "JavaScript",
-     "color": "#f1e05a"
-    },
-    "defaultBranchRef": {
-     "target": {
-      "history": {
-       "nodes": [
-        {
-         "abbreviatedOid": "51cc469",
-         "messageHeadline": "chore: refresh profile data [skip ci]",
-         "committedDate": "2026-12-26T13:03:57Z"
         }
        ]
       }
